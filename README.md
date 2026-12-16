@@ -6,3 +6,4 @@ Reads `pass_telemetry.json` and `dataset.json` from SatDump Meteor-M passes to g
 * **Metadata Tagging:** Automatically pulls the satellite name and UTC pass timestamp from `dataset.json` for chart titles and filenames.
 
 Might be very simple, but it is indeed useful.
+Currently only adjusted for the files that SatDump generates upon decoding. 
